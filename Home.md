@@ -3,6 +3,8 @@
 Blow is a java based orm, which designed keeping in mind the simplicity of use for the end users.
 
 ## Some Features:
+* Able to find out relations between classes.
+* Fetch data based on relationship and can be modified.
 * Able to generate queries for basic insert update delete and select operations.
 * Supports annotation based as well as XML based mappings.
 * No dependency on any other external library.
